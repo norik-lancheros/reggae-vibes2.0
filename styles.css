@@ -1,0 +1,108 @@
+/* CSS responsive ya preparado (del mensaje anterior) */
+/* Header + Nav */
+.site-header { background: linear-gradient(to right, green, yellow, red); color: #fff; display:flex; justify-content:space-between; align-items:center; padding:12px 24px; flex-wrap:wrap; }
+.logo { font-weight:700; }
+.nav { display:flex; gap:16px; flex-wrap:wrap; }
+.nav a { color:#fff; text-decoration:none; font-weight:700; }
+.nav a:hover { text-decoration:underline; }
+
+/* Secciones e imágenes */
+.section { padding:40px 20px; text-align:center; }
+.section img { max-width:100%; height:auto; border-radius:10px; }
+
+/* ===== HERO SECTION (inicio) ===== */
+.hero {
+    height: 100vh; /* pantalla completa */
+    background: url("imagenes/reggae\ banner.jpg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    position: relative;
+}
+
+/* capa oscura encima de la imagen para que resalte el texto */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 1;
+}
+
+.hero-contenido {
+    z-index: 2;
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+/* ===== Redes sociales (usadas en contacto y footer) ===== */
+.redes-footer {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.redes-footer a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    background: #1b5e20;
+    text-decoration: none;
+    font-size: 1.1em;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.redes-footer a:hover {
+    transform: scale(1.1);
+}
+
+/* Colores al pasar el mouse */
+.redes-footer a:nth-child(1):hover { background: #1877f2; } /* Facebook */
+.redes-footer a:nth-child(2):hover { background: #e4405f; } /* Instagram */
+.redes-footer a:nth-child(3):hover { background: #25d366; } /* WhatsApp */
+.redes-footer a:nth-child(4):hover { background: #000000; } /* X/Twitter */
+
+
+/* Tarjetas artistas */
+.artistas { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; margin-top:24px; }
+.tarjeta { background:#fff; border:3px solid #1b5e20; border-radius:12px; width:280px; max-width:100%; padding:16px; box-shadow:4px 4px 10px rgba(0,0,0,.2); text-align:center; }
+.tarjeta img { width:100%; height:220px; object-fit:cover; border-radius:8px; }
+
+/* Sobre mí */
+.perfil { display:flex; gap:30px; justify-content:center; align-items:center; flex-wrap:wrap; text-align:left; }
+.perfil img { width:200px; height:200px; border-radius:50%; object-fit:cover; border:4px solid #1b5e20; }
+.bio { max-width:600px; background:#fff; padding:20px; border-radius:12px; border-left:8px solid #1b5e20; }
+
+/* Footer con redes */
+.site-footer { background:#1b5e20; color:#fff; text-align:center; padding:20px; }
+.redes-footer { margin-top:10px; display:flex; justify-content:center; gap:15px; }
+.redes-footer a { font-size:1.8em; color:#fff; transition:transform .2s, color .2s; }
+.redes-footer a:hover { transform:scale(1.2); }
+.redes-footer a:nth-child(1):hover { color:#1877f2; }
+.redes-footer a:nth-child(2):hover { color:#e4405f; }
+.redes-footer a:nth-child(3):hover { color:#25d366; }
+.redes-footer a:nth-child(4):hover { color:#1da1f2; }
+
+/* Responsive básico */
+@media (max-width: 768px){
+  .nav { justify-content:center; }
+  .perfil { flex-direction:column; text-align:center; }
+}
